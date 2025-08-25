@@ -1,0 +1,266 @@
+/*Written By: Noah Zyskowski on, 5-20-24.
+Written for: Timer Program.
+*/
+
+
+/*Name Reversal
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+*/
+
+#outerNR {
+    font-size: 25px;
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    vertical-align: middle;
+    align-items: center;
+    padding-top: 350px;
+    font-family:  "Proggy", "ProggyTiny", monospace;
+    translate: y;
+    color: rgb(255, 223, 223);
+
+
+}
+
+/*CLOCK
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+*/
+#clock {
+    font-size: 125px;
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    vertical-align: middle;
+    align-items: center;
+    padding-top: 350px;
+    font-family:  "Proggy", "ProggyTiny", monospace;
+    translate: y;
+    color: rgb(255, 223, 223);
+}
+
+body {
+    align-items: center;
+    align-self: center;
+    align-content: center;
+    color: rgb(255, 223, 223);
+    background-image: url("http://studentsites.srtccns.edu/nzyskowski/images/backgroundimage.jpg");
+}
+#number{
+
+    font-size: 125px;
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    vertical-align: middle;
+    align-items: center;
+    padding-top: 350px;
+    font-family:  "Proggy", "ProggyTiny", monospace;
+    translate: y;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 246, 234);
+}
+
+
+
+/* HOMEPAGE
+-------------------------------------------------------------------------------------------------------------*/
+
+#intro { 
+    font-size: 15px;
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    vertical-align: middle;
+    align-items: center;
+    padding-top: 50px;
+    font-family:  "Proggy", "ProggyTiny", monospace;
+    translate: y;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 246, 234);
+}
+
+
+#Image1{
+    max-width: 400px;
+    max-height: 550px;
+    padding: 100px;
+    left: 500px;
+    
+}
+
+#biotext {
+    font-size: 15px;
+    width: 100%;
+    text-align: right;
+    vertical-align: top;
+    font-family:  "Proggy", "ProggyTiny", monospace;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 246, 234);
+}
+
+
+
+#headerarea{
+    grid-area: "logo";
+    background-color: rgb(223, 30, 223);
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    border: 5px;
+    border-color: black;
+}
+
+#logoarea{
+    grid-area: "header";
+    padding: 50px;
+    background-color: aqua;
+}
+
+#picturearea{
+    grid-area: "picture";
+    background-color: black;
+}
+
+/* counter
+----------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+#output {
+    font-size: 125px;
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    vertical-align: middle;
+    align-items: center;
+    padding-top: 350px;
+    font-family: "Proggy", "ProggyTiny", monospace;
+    translate: y;
+    color: rgb(255, 223, 223);
+   
+}
+
+
+ #container{
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 125px 125px;
+    grid-template-rows: 75px;
+    grid-template-areas: 
+    "Addarea Minusarea";
+}
+
+/*HEADER / SSI 
+-----------------------------------------------------------------------------------------------------------------------*/
+
+
+
+
+
+#watchTrackerLabel{
+    font-size: 125px;
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    vertical-align: middle;
+    align-items: center;
+    padding-top: 350px;
+    font-family:  "Proggy", "ProggyTiny", monospace;
+    translate: y;
+    color: rgb(255, 223, 223);
+    
+}
+
+#gridcontainer2 {
+    text-align: center;
+    justify-content: center;
+    display: grid;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 100px;
+    grid-template-areas: 
+    "Startarea Stoparea Resetarea"
+    
+    ;
+}
+
+.stdButton { 
+      background-color: #505563;
+      border: 1px solid transparent;
+      border-radius: .75rem;
+      box-sizing: border-box;
+      color: #FFFFFF;
+      cursor: pointer;
+      flex: 0 0 auto;
+      font-family: "Proggy", "ProggyTiny", monospace;
+      font-size: 1.125rem;
+      font-weight: 600;
+      line-height: 1.5rem;
+      padding: .75rem 1.2rem;
+      text-align: center;
+      text-decoration: none #6B7280 solid;
+      text-decoration-thickness: auto;
+      transition-duration: .2s;
+      transition-property: background-color,border-color,color,fill,stroke;
+      transition-timing-function: cubic-bezier(.4, 0, 0.2, 1);
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: manipulation;
+      width: auto;
+    }
+    
+ .stdButton:hover {
+      background-color: #374151;
+    }
+    
+.stdButton:focus {
+      box-shadow: none;
+      outline: 2px solid transparent;
+      outline-offset: 2px;
+    }
+/*-----------------------------------------------------------------------------------------------------------------------*/
+/*HEADER / SSI 
+/*-----------------------------------------------------------------------------------------------------------------------*/
+
+#ssicontainer {
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    display:grid;
+    background-color: #374151;
+    font-size: 100;
+    font-family: "Proggy", "ProggyTiny", monospace;
+    grid-template-columns: 150px 150px 150px 150px;
+    grid-template-rows: 150px 150px;
+    grid-template-areas: 
+    "Namearea Namearea Namearea Namearea" 
+    "Namereverserarea Counterarea Stopwatcharea Clockarea";
+   
+}
+
+#Namearea{
+    grid-area: Namearea;
+    text-align: center;
+    justify-content: center;
+}   
+
+
+#Namereverserarea {
+    grid-area: Namereverserarea;
+}
+
+#Counterarea {
+    grid-area:Counterarea;
+}
+
+#Stopwatcharea {
+    grid-area:Stopwatcharea;
+
+}
+
+#Clockarea {
+    grid-area:Clockarea;
+
+}
